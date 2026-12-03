@@ -94,3 +94,6 @@ cost = usage.prompt_tokens * float(prices["prompt"]) + usage.completion_tokens *
 print(usage.prompt_tokens, "tokens in,", usage.completion_tokens, "tokens out")
 print(f"${cost:.6f} for this ticket")
 print(f"${cost * 50_000:.2f} for 50,000 tickets")
+
+
+
